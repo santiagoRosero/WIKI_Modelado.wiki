@@ -34,4 +34,4 @@ Se realiza el diseño posterior al diseño logico de la base de datos.
 ####Fase 3: Diseño lógico.
 En esta fase se transforma el modelo conceptual
 ####Fase 3: Diseño físico.
-Se transforma la parte del diseño lógico al SGBD
+Se transforma la parte del diseño lógico al SGBD...
