@@ -1,5 +1,3 @@
-<div style="text-align: justify">
-
 ## Introducción.
 
 Una base de datos es un conjunto de datos organizados de tal modo que sea fácilmente accesible, gestionada y actualizada, que se logra por medio de un buen boceto de la misma. Por tanto, un almacén de datos correctamente diseñada es primordial, ya que permite realizar un análisis minucioso de los requerimientos de una organización conforme a su información. Además de esto, es esencial para lograr los objetivos durante su realización, y así culminar con una base de datos que satisfaga las necesidades del cliente y pueda adaptarse fácilmente al cambio.
