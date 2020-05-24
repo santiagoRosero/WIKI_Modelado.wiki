@@ -13,6 +13,7 @@ Se puede apreciar en la imagen, la forma en que se establecen los dominios, dond
 Una entidad es un objeto que contiene un conjunto de atributos. Por tanto, un objeto representa alguna entidad de la vida real,como el caso de estudio de la clinica veterinaria, donde las entidades son: cita, veterinario, usuario, poliza,cada una tiene su identificador unico y sus repesctivos atributos que la representan. Por otra parte, tenemos las entidades debiles, cuya caracteristica es que no tienen una llave unica que lo representen como la entidad "mascota", por ello deben depender de una entidad fuerte, en este caso usuario. Ahora bien, el estandar de nombrado de estas entidades son:
 
 | Entidad fuerte| Entidad debil |
+| -- | -- |
 |![Entidad fuerte](images/EntidadFuerteUsuario.jpg) | ![Entidad debil](images/EntidadDebilMascota.JPG) |
 | Una entidad fuerte se representa por medio de un retangulo | Una entidad debil es el mismo rectangulo pero con un marco o borde. |
 
