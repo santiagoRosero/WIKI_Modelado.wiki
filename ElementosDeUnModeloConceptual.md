@@ -7,20 +7,19 @@ En una base de datos relacional, establecer un dominio permite describir un conj
 
 ![Dominios](images/Dominios.png)
 
-Se puede apreciar en la imagen, la forma en que se establecen los dominios, donde las casillas de color gris representan las entidades fuertes y las de color amarillo las entidades debiles. Por otro lado, tenemos las llaves foraneas de color azul para diferenciarlos de los atributos propios de la relación y por último representamos en la tabla de dominio la llave primaria con un un subrayado.
+Se puede apreciar en la imagen, la forma en que se establecen los dominios, donde las casillas de color gris representan las entidades fuertes y las de color naranja las entidades debiles. Por otro lado, tenemos las llaves foraneas de color azul para diferenciarlos de los atributos propios de la relación y por último representamos en la tabla de dominio la llave primaria con un un subrayado.
 
 ## Entidades.
 Una entidad es un objeto que contiene un conjunto de atributos. Por tanto, un objeto representa alguna entidad de la vida real,como el caso de estudio de la clinica veterinaria, donde las entidades son: cita, veterinario, usuario, poliza,cada una tiene su identificador unico y sus repesctivos atributos que la representan. Por otra parte, tenemos las entidades debiles, cuya caracteristica es que no tienen una llave unica que lo representen como la entidad "mascota", por ello deben depender de una entidad fuerte, en este caso usuario. Ahora bien, el estandar de nombrado de estas entidades son:
 
 | Entidad fuerte| Entidad debil |
-| -- | -- |
 |![Entidad fuerte](images/EntidadFuerteUsuario.jpg) | ![Entidad debil](images/EntidadDebilMascota.JPG) |
 | Una entidad fuerte se representa por medio de un retangulo | Una entidad debil es el mismo rectangulo pero con un marco o borde. |
 
 ## Atributos.
 Un atributo una propiedad particular que describe a la entidad. Ademas de esto, exiten atributos simples y compuestos, el primero se consideran atomicos porque no se pueden separar, como la edad de una persona, en cambio los compuestos, si se pueden dividir en pequeñas partes por ejemplo el atributo dirección puede ser divido en: domicilio, ciudad, país y código postal.
 Por ende, los estos atributos representan el conjunto de datos que se alamacenan en la base de datos. El extander de nombrado un atributo es:
-![Atributos](images/Atributos.jpg)
+![Atributos](images/Atributos.JPG)
  
 El extandar de nombrado de un atributo es un ovalo que contiene en su interior el nombre del atributo, en este caso el nombre y el apellido de un usuario
 
@@ -39,11 +38,11 @@ Dado dos conjuntos A y B que contienen registros, existen varios tipos de cardin
 
 ## Roles.
 Los roles en una base de datos los roles representan el papel que juega una entidad en una determinada relación, los cuales se representan mediante etiquetas en las líneas que unen rombos con Rectángulos y en este linea de relación se indican los roles. Este tipo de relación se llama recursiva. Por ejemplo, supongos que el tema de estudio de la clinica veterinaria en el conjunto de veterinario existiera un veterinario jefe al cual tuvieran que rendirle cuenta las personas que el tuviera a cargo.
-![Roles](images/Roles.jpg)
+![Roles](images/Roles.JPG)
 
 ## Relación de una entidad en una relación.
 La relación de una entidad en una relación se reprentan en tabla por medio de las llaves foraneas, las cuales muestran a que entidad esta relacionada, esto se puede observar en la imagen del dominio al inicio de esta sección que esta representada por un color azul y en la siguiente tabla.
-![Relaciones](images/Tabla.jpg)
+![Relaciones](images/Tabla.JPG)
 
 ## Tablas.
 Aquí se guardan los datos recogidos en forma de tabla para su facil acceso e interpretacción. En una tabla las columnas representan los atributos y las filas, el conjunto de datos (n-tuplas).
@@ -51,7 +50,7 @@ Aquí se guardan los datos recogidos en forma de tabla para su facil acceso e in
 ## Llaves primarias.
 La llave primaria nos permite tomar un registro de la base de datos como unico, esto se puede observar en la imagen de la tabla de la entidad cita que esta arriba, Por tanto, en una tabla se puede buscar un unico registro con solo saber su llave primaria. El estándar de nombrado se muestra de la siguiente manera.
 
-![Modelado de MER de Chen](images/PK.jpg)
+![Modelado de MER de Chen](images/PK.JPG)
 
 ## Llaves foráneas.
 A diferencia de la llave primaria, la llave foranea se usan para unir tablas, en otras palabras sirven para relacionar lo registros de una tabla con los de los otra, esto se logra observar en la tabla de la cita con la columna cedula que corresponde a la llave primaria del veterinario y el idUsuario que corrensponde a la llave primaria de la entidad usuario (Estan de color azul).
