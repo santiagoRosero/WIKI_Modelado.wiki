@@ -47,7 +47,32 @@ Para usar está instrucción es importante tener en cuenta que dentro de la inst
 
 En este ejemplo utilizamos la instruccione SET para informar que queremos cambiar un campo dentro de la tabla Usuario, y con la instrucción WHERE buscamos dentro de la tabla Usuario al Usuario 'Luis Alberto' mediante su identificación pues ese atributo es su llave primaria. Con esto validamos que únicamente modifique el nomrbre de ese usuario en especifico pues la llave primaria es única en la tabla.
 
-3. DELETE: Permite eliminar registros de una tabla. 
+3. DELETE: Permite eliminar registros de una tabla. Por ejemplo en nuestro caso de la veterinaria si quisieramos borrar de la tabla usuario el registro del Usuario Luis Alberto que insertamos en el ejemplo anterior de la instrucción INSERT, debemoa hacer los siguiente:
+
+    DELETE FROM Usuario WHERE identificación = '12338190';
+
+Con la anterior instrucción, buscamos en la tabla usuario al usuario que tiene el identificador único(llave primaria), 12338190 y con la instrucció  DELETE se elimina ese registro(usuario) de la tabla.
+
+Dentro de SQL también encontramos unas cláuslas que son otra serie de comandos que nos permiten definir los datos que se desean manipular. Entre las más importantes están las mostradas en la siguiente imagen:
+
+![Fuente: https://geotalleres.readthedocs.io/es/latest/conceptos-sql/conceptos_sql.html](images/SQL_Cláusulas.png)
+
+En SQL también encontramos los operadores lógicos como el AND, OR y NOT; Así como los operadores de comparación. Ambos tipos de operadores nos permiten manipular los registros dentro de una base de datos. En las siguientes imámagenes mostraremos los operadores más comunes:
+
+#### Operadores lógicos:
+
+![Fuente: https://geotalleres.readthedocs.io/es/latest/conceptos-sql/conceptos_sql.html](images/SQL_OperadoresLogicos.png)
+
+
+### Operadores de Comparación:
+
+![Fuente: https://geotalleres.readthedocs.io/es/latest/conceptos-sql/conceptos_sql.html](images/SQL_OpComparación.png)
+
+
+#### Funciones de agregado
+Además de los comandos anteriormente mostrados, en SQL existen operadores para funciones de agregado. Es decir, para usar dentro de la cláusula SELECT en grupos de registros con la finalidad de devolver un único valor que cumpla la propiedad que se aplique. Entre estas funciones de agregado tenemos:
+
+![Fuente: https://geotalleres.readthedocs.io/es/latest/conceptos-sql/conceptos_sql.html](images/SQL_FuncAgregado.png)
 
 
 
