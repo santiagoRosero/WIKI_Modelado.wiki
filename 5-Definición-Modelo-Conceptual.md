@@ -3,7 +3,7 @@
 Para la creación del modelo conceptual de una forma completa en la que se describan las entidades, relaciones entre ellas, atributos, llave primarias, llaves foráneas y atributos compuestos, existen diferentes formas o estilos al momento de la creación del modelo. En este caso se mostrarán dos modelos al momento de la creación del modelo conceptual de una base de datos: El modelo MER de Chen y el modelo pata de gallina los cuales sirven para modelar un mismo problema pero con una diferente sintáxis.
 
 ## Modelo MER de Chen
-Peter Pin-Shan Chen, el creador de este modelo que lleva su nombre, denominado también el modelo ER, plantea una serie de ekementos sintácticos y de escritura para que todas las personas puedan entender un modelo de bases de datos; Es decir, para hablar todos el mismo lenguaje. Los elementos definodos por Chen son los siguientes:
+Peter Pin-Shan Chen, el creador de este modelo que lleva su nombre, denominado también el modelo ER, plantea una serie de elementos sintácticos y de escritura para que todas las personas puedan entender un modelo de bases de datos; Es decir, para hablar todos el mismo lenguaje. Los elementos definodos por Chen son los siguientes:
 
 ![Elementos del modelo ER de chen](images/modeloER.png)
 
