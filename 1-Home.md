@@ -9,4 +9,4 @@ Para una clinica veterinaria es importante desarrollar un base de datos que les 
 
 ![Taken from: https://static.vecteezy.com/system/resources/previews/000/656/970/non_2x/vector-veterinarian-and-doctor-with-dog-and-cat-on-counter-in-vet-clinic.jpg](https://static.vecteezy.com/system/resources/previews/000/656/970/non_2x/vector-veterinarian-and-doctor-with-dog-and-cat-on-counter-in-vet-clinic.jpg "https://static.vecteezy.com/system/resources/previews/000/656/970/non_2x/vector-veterinarian-and-doctor-with-dog-and-cat-on-counter-in-vet-clinic.jpg")
 
-A partir del ejemplo anterior se desarrollarán los siguientes ítems que se centrarán en el desaroolo de la base de datos de la veterinaria. 
+A partir del ejemplo anterior se desarrollarán los siguientes ítems que se centrarán en el desarollo de la base de datos de la veterinaria. 
